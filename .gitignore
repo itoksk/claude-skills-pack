@@ -14,3 +14,7 @@ node_modules/
 *.tmp
 *.bak
 *.bak.*
+
+# Build artifacts
+presentations/preview-*.jpg
+presentations/*.pdf

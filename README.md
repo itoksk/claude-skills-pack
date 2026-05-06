@@ -96,6 +96,20 @@ claude
 
 ---
 
+## 紹介スライド
+
+このパックの紹介スライドを `presentations/` に同梱しています:
+
+- `presentations/intro.pptx` — 14 枚の編集マガジン調デッキ (PowerPoint で開ける)
+- `presentations/intro.script.md` — 進行台本 (7 セクション構成)
+- `presentations/intro.data.json` — 上記の元データ
+
+このデッキは、本パックに含まれる **`training-deck` 自身** で生成しています。
+
+「Skill から成果物まで一気通貫で作れる」ことのデモを兼ねており、社内勉強会・配布告知・ブログ素材としてそのまま使えます。
+
+---
+
 ## 設計思想
 
 Anthropic 公式 [skill-creator](https://github.com/anthropics/skills) のベストプラクティスに従っています:
