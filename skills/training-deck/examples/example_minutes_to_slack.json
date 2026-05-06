@@ -1,0 +1,130 @@
+{
+  "course": "AI活用研修 - 業務効率化編",
+  "videoNo": "03",
+  "videoTitle": "議事録AIで会議メモをSlackに自動共有",
+  "duration": 10,
+  "target": "営業/CS",
+  "outputPath": "/tmp/training_deck_minutes.pptx",
+
+  "coverEditorial": "会議メモは、書く時代から流す時代へ。",
+
+  "openingHeadline": "毎週、議事録に1時間かけていませんか？",
+  "openingStory": [
+    "終業30分前。議事録だけが残ってる…",
+    "営業会議が終わるたび、録音を聞き直して箇条書きにし、整形してSlackに貼る作業。",
+    "週3回 × 各40分 = 月8時間。本来、提案準備に使いたい時間。"
+  ],
+  "sceneTime": "17:30",
+
+  "backOfEnvelopeHeadline": "手書き議事録の、試算。",
+  "backOfEnvelope": {
+    "factor1": { "label": "PER MEETING", "value": "40", "unit": "分" },
+    "factor2": { "label": "WEEKLY",      "value": "3",  "unit": "回" },
+    "total":   { "label": "MONTHLY",     "value": "8",  "unit": "時間", "suffix": "の作業" },
+    "commentMain": [
+      { "text": "提案準備に使いたい時間が、" },
+      { "text": "議事録整形", "bold": true },
+      { "text": "に消えている。" }
+    ],
+    "commentSub": "1ヶ月単位で見ると、無視できない量。"
+  },
+
+  "beforeAfter": {
+    "headline": "40分の手作業を、12分の確認に。",
+    "before": [
+      "録音を聞き直す",
+      "要点を箇条書きに",
+      "Slackに貼り付け"
+    ],
+    "after": [
+      "録音をAIに渡す",
+      "出力を確認",
+      "Slack自動投稿"
+    ],
+    "improvement": { "from": 40, "to": 12, "unit": "分" }
+  },
+
+  "goalHeadline": "今日のゴールは、判断軸を3つ持ち帰ること。",
+  "judgments": [
+    { "label": "どこから自動化するか", "tool": "Whisper", "reason": "音声→テキストが先" },
+    { "label": "誰がレビューするか",   "tool": "ChatGPT", "reason": "要点抽出を任せる" },
+    { "label": "どう共有するか",       "tool": "Slack",   "reason": "既存導線に乗せる" }
+  ],
+
+  "demo": {
+    "headline": "完成形：録音→3分でSlack投稿。",
+    "screenshotPath": "",
+    "points": [
+      { "shortLabel": "POINT 01", "title": "音声録音", "body": "ボイレコで普通に録音" },
+      { "shortLabel": "POINT 02", "title": "AI処理",   "body": "1クリックで要点抽出" },
+      { "shortLabel": "POINT 03", "title": "投稿",     "body": "チャンネルへ自動共有" }
+    ]
+  },
+
+  "blueprint": {
+    "headline": "3ステップで完成。",
+    "steps": [
+      { "no": "01", "title": "音声→テキスト", "tool": "Whisper", "outcome": "文字起こしファイル" },
+      { "no": "02", "title": "要点抽出",      "tool": "ChatGPT", "outcome": "Markdown議事録" },
+      { "no": "03", "title": "Slack投稿",     "tool": "Webhook", "outcome": "チャンネル投稿" }
+    ]
+  },
+
+  "stepDetails": [
+    {
+      "title": "音声→テキスト",
+      "screenLabel": "Whisper API設定画面",
+      "inputHint": "API キーを貼り付け",
+      "operation": "1. OpenAI 管理画面でAPIキーを発行\n2. 録音ファイル (mp3/wav) をアップ\n3. curl で送信して結果を取得",
+      "talk": "「ここでAPIキーを貼り付けます。一度きりの作業なので、最初だけ丁寧に。」",
+      "highlights": ["一度きりの作業"],
+      "trap": "音声ファイルは25MB制限。長い会議は分割が必要"
+    },
+    {
+      "title": "要点抽出",
+      "screenLabel": "ChatGPT プロンプト画面",
+      "inputHint": "文字起こしを貼り付け",
+      "operation": "1. プロンプトに『要点3つ・決定事項・次のアクション』指定\n2. 文字起こしを末尾に貼る\n3. 出力を確認して微調整",
+      "talk": "「要点・決定・次回アクションの3点セットで頼むと安定します。」",
+      "highlights": ["3点セット"],
+      "trap": "雑談まで残ると読みにくい。プロンプトで除外指示"
+    },
+    {
+      "title": "Slack投稿",
+      "screenLabel": "Slack Webhook設定",
+      "inputHint": "Webhook URL を入力",
+      "operation": "1. Slack の Incoming Webhooks で URL 取得\n2. curl で JSON を POST\n3. チャンネルに投稿されるか確認",
+      "talk": "「最初は自分のDMチャンネルで試してから、本番チャンネルへ。」",
+      "highlights": ["自分のDMチャンネルで試して"],
+      "trap": "全社オープンチャンネルにいきなり流さない"
+    }
+  ],
+
+  "cautionHeadline": "やってはいけない、を先に覚える。",
+  "cautionNg": "録音内容を全社オープンチャンネルにそのまま流す",
+  "cautionNgEmphasis": ["全社オープンチャンネル", "そのまま"],
+  "cautionOks": [
+    "投稿前に内容を必ず人間が確認する",
+    "個人情報・取引先名はマスクする",
+    "クローズドチャンネルから始める"
+  ],
+
+  "useScenesHeadline": "他の場面でも、同じ仕組みで効く。",
+  "useScenes": [
+    { "label": "週次定例",     "body": "顧客名は伏せて要点だけ共有" },
+    { "label": "1on1ふり返り",  "body": "メモ係いらず、本人の頭は会話に集中" },
+    { "label": "ウェビナー後", "body": "登壇内容→FAQ生成までワンセット" }
+  ],
+
+  "wrapHeadline": "明日の朝イチで、最初の1本を試す。",
+  "wrapTakeaways": [
+    "Whisper でまず文字起こし",
+    "ChatGPT に要点を書かせる",
+    "Slack Webhook で投稿"
+  ],
+  "nextEp": {
+    "num": "04",
+    "title": "議事録から営業アクションを自動生成",
+    "hook": "次回は、AIが翌週のToDoまで提案します。"
+  }
+}

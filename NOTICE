@@ -1,0 +1,43 @@
+Claude Skills Pack
+Copyright (c) 2026 itoksk
+
+このリポジトリ全体は MIT License で配布しています (LICENSE 参照)。
+
+----------------------------------------------------------------------
+第三者著作物 / Third-Party Notices
+----------------------------------------------------------------------
+
+このリポジトリには以下の第三者ライセンスの著作物に基づく派生物が
+含まれます。各著作物のライセンス条項に従ってください。
+
+1. liftkit-design-principles/
+----------------------------------------
+
+   このディレクトリは LiftKit (Chainlift/liftkit) からデザイン数学
+   (黄金比 φ ベースのスケーリング公式・タイポグラフィ計算式・
+   コンポーネント padding 公式) を抽出した派生著作物です。
+
+   - 元著作物: LiftKit by Chainlift
+   - URL: https://github.com/Chainlift/liftkit
+   - ライセンス: Apache License 2.0
+
+   Apache License 2.0 全文:
+   https://www.apache.org/licenses/LICENSE-2.0
+
+   Apache 2.0 第 4 条 (Redistribution) に従い、以下を表示します:
+
+   - 著作権表示の保持: Copyright Chainlift contributors
+   - ライセンス通知の同梱 (本 NOTICE)
+   - 変更内容の明示:
+     本リポジトリでは、LiftKit のデザイン公式を CSS 変数 / Tailwind
+     config 形式に再構成した参照ドキュメントを提供しています。
+     LiftKit 本体のコード (TypeScript / SCSS) は含めていません。
+     公式・原則のみを抽出した派生物です。
+
+   - DISCLAIMER: 本派生物は LiftKit と無関係に維持されており、
+     LiftKit プロジェクトおよび Chainlift によって承認・後援された
+     ものではありません。
+
+----------------------------------------------------------------------
+END OF NOTICE
+----------------------------------------------------------------------

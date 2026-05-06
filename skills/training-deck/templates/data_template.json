@@ -1,0 +1,139 @@
+{
+  "_comment": "training-deck の data.json テンプレ (13 スライド版)。コメント (_comment) は使用前に削除してください。",
+
+  "course": "[ コース名 — 例: AI活用研修 - 業務効率化編 ]",
+  "videoNo": "01",
+  "videoTitle": "[ セッションタイトル 30字以内 ]",
+  "duration": 10,
+  "target": "[ ターゲット職種 — 営業 / マーケ / 事務 など ]",
+  "outputPath": "/path/to/output.pptx",
+
+  "_slide01_cover": "Slide 01 COVER で使う",
+  "coverEditorial": "[ 編集 editorial サブタイトル — 例: 議事録は、書く時代から流す時代へ。 ]",
+
+  "_slide02_opening": "Slide 02 OPENING で使う",
+  "openingHeadline": "[ 30字以内の問いかけ — 例: 毎週、議事録に1時間かけていませんか？ ]",
+  "openingStory": [
+    "[ 第1行 (引用) — 60字以内 例: 終業30分前。議事録だけが残ってる… ]",
+    "[ 第2行 (本文) — 60字以内 ]",
+    "[ 第3行 (本文) — 60字以内 ]"
+  ],
+  "sceneTime": "10:14 AM",
+
+  "_slide03_boe": "Slide 03 BACK OF ENVELOPE で使う",
+  "backOfEnvelopeHeadline": "[ 試算の見出し — 例: 手作業の、試算。 ]",
+  "backOfEnvelope": {
+    "factor1": { "label": "PER TASK", "value": "40", "unit": "分" },
+    "factor2": { "label": "WEEKLY",   "value": "3",  "unit": "回" },
+    "total":   { "label": "MONTHLY",  "value": "8",  "unit": "時間", "suffix": "の作業" },
+    "commentMain": [
+      { "text": "本来やりたい仕事の時間が、" },
+      { "text": "この作業", "bold": true },
+      { "text": "に消えている。" }
+    ],
+    "commentSub": "1ヶ月単位で見ると、無視できない量。"
+  },
+
+  "_slide04_beforeAfter": "Slide 04 BEFORE / AFTER で使う",
+  "beforeAfter": {
+    "headline": "[ Before/After の見出し — 30字以内 ]",
+    "before": [
+      "[ 手作業1 ]",
+      "[ 手作業2 ]",
+      "[ 手作業3 ]"
+    ],
+    "after": [
+      "[ AI処理1 ]",
+      "[ AI処理2 ]",
+      "[ 確認のみ ]"
+    ],
+    "improvement": { "from": 40, "to": 12, "unit": "分" }
+  },
+
+  "_slide05_goal": "Slide 05 GOAL で使う",
+  "goalHeadline": "[ ゴール宣言 — 30字以内 例: 今日のゴールは、判断軸を3つ持ち帰ること。 ]",
+  "judgments": [
+    { "label": "[ 判断軸1の質問 ]", "tool": "[ 答え/Key Concept ]", "reason": "[ 理由 ]" },
+    { "label": "[ 判断軸2の質問 ]", "tool": "[ 答え ]", "reason": "[ 理由 ]" },
+    { "label": "[ 判断軸3の質問 ]", "tool": "[ 答え ]", "reason": "[ 理由 ]" }
+  ],
+
+  "_slide06_demo": "Slide 06 DEMO で使う",
+  "demo": {
+    "headline": "[ 完成形の見出し — 30字以内 ]",
+    "screenshotPath": "[ 任意: スクショの相対パス。なければ ASCII mockup ]",
+    "points": [
+      { "shortLabel": "POINT 01", "title": "[ ポイント1 ]", "body": "[ 補足 ]" },
+      { "shortLabel": "POINT 02", "title": "[ ポイント2 ]", "body": "[ 補足 ]" },
+      { "shortLabel": "POINT 03", "title": "[ ポイント3 ]", "body": "[ 補足 ]" }
+    ]
+  },
+
+  "_slide07_blueprint": "Slide 07 BLUEPRINT で使う",
+  "blueprint": {
+    "headline": "[ 全体像の見出し — 例: 3ステップで完成。 ]",
+    "steps": [
+      { "no": "01", "title": "[ ステップ1 ]", "tool": "[ 使うツール ]", "outcome": "[ 成果物 ]" },
+      { "no": "02", "title": "[ ステップ2 ]", "tool": "[ 使うツール ]", "outcome": "[ 成果物 ]" },
+      { "no": "03", "title": "[ ステップ3 ]", "tool": "[ 使うツール ]", "outcome": "[ 成果物 ]" }
+    ]
+  },
+
+  "_slide08-10_stepDetails": "Slide 08-10 STEP DETAIL ×3 で使う",
+  "stepDetails": [
+    {
+      "title": "[ ステップ1 詳細タイトル ]",
+      "screenLabel": "[ 画面ラベル — 例: API設定画面 ]",
+      "inputHint": "[ 入力欄のヒント — 例: API キーを貼り付け ]",
+      "operation": "1. [ 操作1 ]\n2. [ 操作2 ]\n3. [ 操作3 ]",
+      "talk": "「[ 講師のトーク — 動画ならセリフ全文、ライブならキーフレーズ、口語 〜です/〜ですね ]」",
+      "highlights": ["[ ハイライトしたい単語1 ]"],
+      "trap": "[ 落とし穴 — 例: 25MB ファイル制限 ]"
+    },
+    {
+      "title": "[ ステップ2 ]",
+      "screenLabel": "[ 画面 ]",
+      "operation": "...",
+      "talk": "...",
+      "trap": "..."
+    },
+    {
+      "title": "[ ステップ3 ]",
+      "screenLabel": "[ 画面 ]",
+      "operation": "...",
+      "talk": "...",
+      "trap": "..."
+    }
+  ],
+
+  "_slide11_caution": "Slide 11 CAUTION で使う",
+  "cautionHeadline": "[ 注意点の見出し — 30字以内 ]",
+  "cautionNg": "[ NG事例 — 短く具体的に ]",
+  "cautionNgEmphasis": ["[ ハイライトしたい部分 ]"],
+  "cautionOks": [
+    "[ OK事例1 ]",
+    "[ OK事例2 ]",
+    "[ OK事例3 ]"
+  ],
+
+  "_slide12_useScenes": "Slide 12 USE SCENES で使う",
+  "useScenesHeadline": "[ 活用シーンの見出し — 30字以内 ]",
+  "useScenes": [
+    { "label": "[ シーン1 ]", "body": "[ 補足 ]" },
+    { "label": "[ シーン2 ]", "body": "[ 補足 ]" },
+    { "label": "[ シーン3 ]", "body": "[ 補足 ]" }
+  ],
+
+  "_slide13_wrapUp": "Slide 13 WRAP UP で使う",
+  "wrapHeadline": "[ まとめの見出し — 例: 明日の朝イチで、最初の1本を試す。 ]",
+  "wrapTakeaways": [
+    "[ 持ち帰り1 ]",
+    "[ 持ち帰り2 ]",
+    "[ 持ち帰り3 ]"
+  ],
+  "nextEp": {
+    "num": "02",
+    "title": "[ 次回タイトル ]",
+    "hook": "[ 次回への橋渡しトーク ]"
+  }
+}
