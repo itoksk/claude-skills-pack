@@ -1,67 +1,30 @@
 {
-  "course": "Claude Code Skills Pack — 配布開始のお知らせ",
+  "course": "Claude Code Skills Pack — 5本の紹介",
   "videoNo": "01",
-  "videoTitle": "5つのSkillを、1コマンドで。",
+  "videoTitle": "Claude Codeに、5つの武器を。",
   "duration": 10,
   "target": "全職種",
   "outputPath": "/Users/keisuke/git/claude-skills-pack/presentations/intro.pptx",
   "outline": [
     "cover",
-    "opening",
-    "ba",
     "goal",
-    "demo",
     "blueprint",
     "step:0",
     "step:1",
     "step:2",
     "step:3",
     "step:4",
-    "caution",
     "useScenes",
     "wrap"
   ],
-  "coverEditorial": "Claude Code を強化する、厳選パック配布開始。",
+  "coverEditorial": "Claude Codeを強化する、厳選パックの中身。",
 
-  "openingHeadline": "Skillが多すぎて、選べていますか？",
-  "openingStory": [
-    "『あれ便利そう、これも便利そう…』が積み重なって、結局どれを使えばいいか分からない。",
-    "GitHub に散らばる Skill を毎回探して、依存ライブラリで詰まって、結局触らない。",
-    "「使う側の労力」が、Skill のメリットを食いつぶしている。"
-  ],
-  "sceneTime": "現場の風景",
-
-  "beforeAfter": {
-    "headline": "個別調達の煩雑さを、1コマンドの軽さに。",
-    "before": [
-      "30本超から探す",
-      "依存で詰まる",
-      "結局触らない"
-    ],
-    "after": [
-      "厳選5本だけ",
-      "install.shで一括",
-      "5分後には叩ける"
-    ],
-    "improvement": { "from": 30, "to": 20, "unit": "分" }
-  },
-
-  "goalHeadline": "厳選した3つの判断軸を、共有しておきます。",
+  "goalHeadline": "このパックの3つの特徴。",
   "judgments": [
-    { "label": "誰でも使えるか",   "tool": "横断性",         "reason": "職種・業界を限定しない" },
-    { "label": "ベスプラ準拠か",   "tool": "skill-creator", "reason": "Anthropic公式の作法に沿う" },
-    { "label": "完成度は十分か",   "tool": "再現性",         "reason": "依存・ライセンスまで詰めた" }
+    { "label": "横断性が高い",   "tool": "誰でも",        "reason": "職種・業界を限定しない" },
+    { "label": "ベスプラ準拠",   "tool": "skill-creator", "reason": "Anthropic公式の作法に沿う" },
+    { "label": "完成度が高い",   "tool": "再現性",        "reason": "依存・ライセンスまで詰めた" }
   ],
-
-  "demo": {
-    "headline": "完成形：5分で、5本がすぐ叩ける。",
-    "screenshotPath": "",
-    "points": [
-      { "shortLabel": "STEP 01", "title": "git clone",     "body": "リポをHOMEにクローン" },
-      { "shortLabel": "STEP 02", "title": "./install.sh", "body": "5本をsymlinkで配置" },
-      { "shortLabel": "STEP 03", "title": "/skill-name",  "body": "新セッションで即起動" }
-    ]
-  },
 
   "blueprint": {
     "headline": "5本のラインナップ、こうなっています。",
@@ -118,17 +81,8 @@
       "operation": "1. 自然言語からノード/エッジ構造化\n2. .drawio (XML) を生成\n3. PNG/SVG/PDFをXML埋め込みで",
       "talk": "「PNGにもXMLが埋め込まれるので、後からdrawioで再編集できる。図のソース管理が楽。」",
       "highlights": ["XML埋め込み", "再編集"],
-      "trap": "drawio CLIだけ事前 brew インストール"
+      "trap": "PNG/SVGも含めて再編集可能なソース扱い"
     }
-  ],
-
-  "cautionHeadline": "気をつけたい点を、先に整理。",
-  "cautionNg": "全部の依存ライブラリを最初に一気にインストールする",
-  "cautionNgEmphasis": ["全部", "一気に"],
-  "cautionOks": [
-    "依存はINSTALL.mdに従い必要分だけ",
-    "liftkit派生はNOTICE保持必須",
-    "既存名と衝突したら自動でバックアップ"
   ],
 
   "useScenesHeadline": "役職別、最初の1本はこうなる。",
@@ -138,10 +92,10 @@
     { "label": "Web開発 / デザイン", "body": "sitemap-search + liftkit併用" }
   ],
 
-  "wrapHeadline": "明日の朝イチで、5本まとめて入れる。",
+  "wrapHeadline": "5本のラインナップ、これがあなたの武器に。",
   "wrapTakeaways": [
-    "git clone & install.sh",
-    "READMEの役職別表で1本選ぶ",
-    "良かった1本を職場でシェア"
+    "5本それぞれが用途を直接支援",
+    "役職別の入口で自分の1本を発見",
+    "気に入った1本を職場で共有"
   ]
 }

@@ -18,3 +18,8 @@ node_modules/
 # Build artifacts
 presentations/preview-*.jpg
 presentations/*.pdf
+
+# Office lock files
+~$*.pptx
+~$*.docx
+~$*.xlsx
